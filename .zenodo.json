@@ -1,0 +1,26 @@
+{
+  "title": "Monthly Commodity Spot and Futures Data for 17 Primary Commodities",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "Farag, Markos"
+    },
+    {
+      "name": "Snudden, Stephen",
+      "affiliation": "Wilfrid Laurier University",
+      "orcid": "0000-0002-4033-3235"
+    },
+    {
+      "name": "Upton, Greg"
+    }
+  ],
+  "description": "Monthly averages, end-of-month and mixed-frequency spot prices, futures prices and futures-based forecasts for 17 energy, metal and agricultural commodities. This archive covers the working paper sample through December 2022.",
+  "keywords": [
+    "commodity prices",
+    "futures",
+    "forecasting",
+    "temporal aggregation"
+  ],
+  "license": "cc-by-4.0",
+  "notes": "Cite this dataset, the accompanying LCERPA working paper and the original data sources listed in the paper."
+}

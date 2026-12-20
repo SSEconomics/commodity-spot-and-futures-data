@@ -39,6 +39,9 @@ This repository is intended for general research use. A separate replication pac
 ---
 
 ## How to Cite
+
+[Dataset v1.0.0](https://github.com/SSEconomics/commodity-spot-and-futures-data/releases/tag/v1.0.0) · [Citation](CITATION.cff)
+
 When using this dataset, please cite the accompanying working paper and the original data sources listed in the paper:
 
 > Farag, M., S. Snudden, and G. Upton (2024). *Can Futures Prices Predict the Real Price of Primary Commodities?* LCERPA Working Paper 2024-3.

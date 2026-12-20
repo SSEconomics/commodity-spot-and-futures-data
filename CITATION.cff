@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: Cite this dataset, the accompanying LCERPA working paper and the original data sources listed
+  in the paper.
+title: Monthly Commodity Spot and Futures Data for 17 Primary Commodities
+type: dataset
+authors:
+- family-names: Farag
+  given-names: Markos
+- family-names: Snudden
+  given-names: Stephen
+  affiliation: Wilfrid Laurier University
+  orcid: https://orcid.org/0000-0002-4033-3235
+- family-names: Upton
+  given-names: Greg
+version: 1.0.0
+date-released: '2026-12-20'
+repository-code: https://github.com/SSEconomics/commodity-spot-and-futures-data
+license: CC-BY-4.0
+abstract: Monthly averages, end-of-month and mixed-frequency spot prices, futures prices and futures-based
+  forecasts for 17 energy, metal and agricultural commodities. This archive covers the working paper sample
+  through December 2022.
+keywords:
+- commodity prices
+- futures
+- forecasting
+- temporal aggregation
+references:
+- type: report
+  title: Can Futures Prices Predict the Real Price of Primary Commodities?
+  year: 2024
+  number: 2024-3
+  url: https://www.lcerpa.org/files/LCERPA_2024_3.pdf
+  institution:
+    name: Laurier Centre for Economic Research and Policy Analysis
+  authors:
+  - family-names: Farag
+    given-names: Markos
+  - family-names: Snudden
+    given-names: Stephen
+    affiliation: Wilfrid Laurier University
+    orcid: https://orcid.org/0000-0002-4033-3235
+  - family-names: Upton
+    given-names: Greg
