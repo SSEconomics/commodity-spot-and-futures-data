@@ -13,6 +13,8 @@ authors:
 - family-names: Upton
   given-names: Greg
 version: 1.0.0
+doi: "10.5281/zenodo.25464996"
+commit: "0955a982fe4f2a3bad48283ecd8f6911357b8371"
 date-released: '2026-12-20'
 repository-code: https://github.com/SSEconomics/commodity-spot-and-futures-data
 license: CC-BY-4.0

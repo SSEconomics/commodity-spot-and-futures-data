@@ -1,6 +1,7 @@
 
 # Monthly Commodity Spot and Futures Data (17 Primary Commodities)
 
+[![Zenodo DOI for all versions](https://zenodo.org/badge/DOI/10.5281/zenodo.25464995.svg)](https://doi.org/10.5281/zenodo.25464995)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 ## Overview
@@ -40,7 +41,7 @@ This repository is intended for general research use. A separate replication pac
 
 ## How to Cite
 
-[Dataset v1.0.0](https://github.com/SSEconomics/commodity-spot-and-futures-data/releases/tag/v1.0.0) · [Citation](CITATION.cff)
+Farag, M., Snudden, S., and Upton, G. (2026). *Monthly Commodity Spot and Futures Data for 17 Primary Commodities* ([v1.0.0](https://github.com/SSEconomics/commodity-spot-and-futures-data/releases/tag/v1.0.0)) [Data set]. Zenodo. <https://doi.org/10.5281/zenodo.25464996> · [Citation file](CITATION.cff)
 
 When using this dataset, please cite the accompanying working paper and the original data sources listed in the paper:
 
